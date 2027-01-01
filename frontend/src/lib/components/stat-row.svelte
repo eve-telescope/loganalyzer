@@ -20,6 +20,8 @@
   <dd class="shrink-0 font-mono text-sm font-medium text-zinc-100 tabular-nums">
     {#if typeof value === 'number'}
       <AnimatedNumber {value} {format} />
-    {:else}{value}{/if}
+    {:else}
+      {value}
+    {/if}
   </dd>
 </div>

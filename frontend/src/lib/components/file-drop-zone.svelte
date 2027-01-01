@@ -91,9 +91,7 @@
           Drop your combat log here or
           <span class="text-amber-400">browse</span>
         </p>
-        <p class="mt-1 text-xs text-zinc-500">
-          .txt or .log files up to {maxSizeMb}MB
-        </p>
+        <p class="mt-1 text-xs text-zinc-500">.txt or .log files up to {maxSizeMb}MB</p>
       {/if}
     </div>
     <input

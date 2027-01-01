@@ -404,8 +404,7 @@
         {/if}
         //
         {formatDuration(summary.combatDurationSeconds)}
-        {selection ? 'selected' : ''} //
-        <AnimatedNumber value={filteredEvents.length} /> events //
+        {selection ? 'selected' : ''} // <AnimatedNumber value={filteredEvents.length} /> events //
         <AnimatedNumber value={details.pilotsInvolved} />
         pilots
       </p>
@@ -451,9 +450,11 @@
           <StatRow
             label="Biggest hit"
             value={details.biggestHitOut?.damage ?? '—'}
-            hint={details.biggestHitOut
-              ? `${details.biggestHitOut.weapon} → ${details.biggestHitOut.pilot}`
-              : undefined}
+            hint={
+              details.biggestHitOut
+                ? `${details.biggestHitOut.weapon} → ${details.biggestHitOut.pilot}`
+                : undefined
+            }
           />
           <StatRow label="Targets engaged" value={details.uniqueTargets} />
         </dl>
@@ -475,9 +476,11 @@
           <StatRow
             label="Hardest hit taken"
             value={details.biggestHitIn?.damage ?? '—'}
-            hint={details.biggestHitIn
-              ? `${details.biggestHitIn.weapon} ← ${details.biggestHitIn.pilot}`
-              : undefined}
+            hint={
+              details.biggestHitIn
+                ? `${details.biggestHitIn.weapon} ← ${details.biggestHitIn.pilot}`
+                : undefined
+            }
           />
           <StatRow label="Unique attackers" value={details.uniqueAttackers} />
         </dl>
@@ -504,7 +507,7 @@
       <StatPanel title="Energy Warfare" accent="purple">
         <p class="font-mono text-2xl font-bold text-purple-400 tabular-nums">
           <AnimatedNumber value={details.neutIn} />
-          <span class="text-sm font-medium text-purple-300/80"> GJ </span>
+          <span class="text-sm font-medium text-purple-300/80">GJ</span>
         </p>
         <p class="mb-3 text-xs text-zinc-400">drained from you</p>
         <dl class="space-y-1.5">
